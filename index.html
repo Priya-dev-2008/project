@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do App</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    h1 {
+        color: #333;
+        margin-top: 20px;
+    }
+
+    form {
+        margin: 20px;
+    }
+
+    input[type="text"] {
+        padding: 10px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        padding: 10px 15px;
+        background-color: #28a745;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #218838;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        background: white;
+        margin: 10px auto;
+        padding: 10px;
+        width: 300px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    a {
+        color: red;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>My To-Do List</h1>
+
+    <form>
+        <input type="text" placeholder="Enter task">
+        <button type="submit">Add</button>
+    </form>
+
+    <ul>
+        <li>Sample Task <a href="#">Delete</a></li>
+    </ul>
+
+</body>
+</html>
